@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MusicHub — Editar perfil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="editarPerfil.css">
+</head>
+<body>
+
+  <!-- Barra de Navegação Superior -->
+  <header class="barra-navegacao">
+    <div class="conteiner conteudo-navegacao">
+      <div class="esquerda-navegacao">
+        <a href="inicio.html" class="titulo-secao-nav">Sua música</a>
+
+        <nav class="links-navegacao">
+          <a href="inicio.html">Início</a>
+          <a href="index.html">Explorar</a>
+          <a href="playlists.html">Playlists</a>
+          <a href="favoritas.html">Favoritas</a>
+        </nav>
+      </div>
+
+      <div class="direita-navegacao">
+        <span class="selo-gratuito">100% gratuita</span>
+
+        <a href="perfil.html" class="perfil-topo">
+          <img src="../VisaoAdm.imgs/fotoMoco.png" class="avatar-topo">
+          <div class="info-topo">
+            <strong>Rafael Costa</strong>
+            <span>Meu perfil</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="conteudo-principal">
+    <div class="conteiner">
+      <!-- Caminho de Navegação (Breadcrumb) -->
+      <nav class="caminho-navegacao" aria-label="Localização">
+        <a href="inicio.html">Sua biblioteca</a>
+        <span>/</span>
+        <a href="perfil.html">Perfil</a>
+        <span>/</span>
+        <span class="atual">Editar</span>
+      </nav>
+
+      <!-- Link Voltar -->
+      <a href="perfil.html" class="link-voltar">
+        <span aria-hidden="true">&larr;</span> Voltar ao perfil
+      </a>
+
+      <!-- Cabeçalho da Página -->
+      <section class="cabecalho-pagina">
+        <h1>Editar perfil</h1>
+        <p>Seu perfil, do seu jeito. Atualize suas informações pessoais.</p>
+      </section>
+
+      <!-- Formulário de Edição de Perfil -->
+      <form action="perfil.html" method="post" class="formulario-perfil">
+        <div class="grade-edicao-perfil">
+          <!-- Cartão Esquerdo: Foto do Perfil -->
+          <div class="cartao-foto">
+            <h2>Foto do perfil</h2>
+
+            <img 
+              src="../VisaoAdm.imgs/fotoMoco.png" 
+              alt="Rafael Costa" 
+              class="preview-foto"
+            >
+
+            <label for="upload-foto-perfil" class="botao-alterar-foto">
+              Alterar foto
+            </label>
+            <input type="file" id="upload-foto-perfil" accept="image/jpeg, image/png" hidden>
+
+            <span class="dica-foto">JPG ou PNG &bull; Até 5 MB</span>
+          </div>
+
+          <!-- Coluna Direita: Informações Pessoais e Botões -->
+          <div class="coluna-direita-formulario">
+            <div class="cartao-informacoes">
+              <h2>Informações pessoais</h2>
+
+              <div class="grupo-campo">
+                <label for="nome-completo">Nome completo</label>
+                <input 
+                  type="text" 
+                  id="nome-completo" 
+                  name="nome" 
+                  value="Rafael Costa" 
+                  required
+                >
+              </div>
+
+              <div class="grupo-campo">
+                <label for="email-usuario">E-mail</label>
+                <input 
+                  type="email" 
+                  id="email-usuario" 
+                  name="email" 
+                  value="rafael.costa@email.com" 
+                  required
+                >
+              </div>
+
+              <div class="grupo-campo">
+                <label for="sobre-voce">Sobre você</label>
+                <textarea 
+                  id="sobre-voce" 
+                  name="sobre" 
+                  rows="4"
+                >Sua música, suas coleções, do seu jeito.</textarea>
+                <span class="ajuda-campo">Uma frase para deixar seu perfil com a sua cara.</span>
+              </div>
+            </div>
+
+            <!-- Botões de Ação -->
+            <div class="acoes-formulario">
+              <a href="perfil.html" class="botao-cancelar">Cancelar</a>
+              <button type="submit" class="botao-salvar">Salvar alterações</button>
+            </div>
+
+            <p class="nota-rodape-formulario">Suas playlists e músicas favoritas continuam com você.</p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <!-- Barra Inferior do Reprodutor (Player) -->
+  <footer class="barra-reprodutor">
+    <div class="musica-atual">
+      <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=120&q=80" alt="Entre órbitas">
+      <div class="detalhes-musica">
+        <strong>Entre órbitas</strong>
+        <span>Luna Martins</span>
+      </div>
+      <button type="button" class="botao-curtir-ativo" aria-label="Música favoritada">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 20.5s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10.5c0 5.5-7 10-7 10z"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="controles-centrais">
+      <div class="botoes-reproducao">
+        <button type="button" class="botao-icone-player" aria-label="Anterior">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M19 20L9 12l10-8v16zM5 19V5"/>
+          </svg>
+        </button>
+        <button type="button" class="botao-play" aria-label="Reproduzir">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </button>
+        <button type="button" class="botao-icone-player" aria-label="Próxima">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M5 4l10 8-10 8V4zM19 5v14"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="linha-progresso">
+        <span>0:00</span>
+        <div class="trilha-progresso">
+          <div class="progresso-ativo"></div>
+        </div>
+        <span>3:48</span>
+      </div>
+    </div>
+
+    <div class="controles-volume">
+      <button type="button" class="botao-icone-player" aria-label="Volume">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+        </svg>
+      </button>
+      <div class="trilha-volume">
+        <div class="volume-ativo"></div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

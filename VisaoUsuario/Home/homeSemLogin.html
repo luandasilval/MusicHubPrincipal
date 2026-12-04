@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MusicHub — A vida acontece no play</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="homeSemLogin.css">
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body class="com-aside">
+
+  <!-- Barra Lateral Esquerda Retrátil -->
+  <aside class="barra-lateral" id="barra-lateral">
+    <button type="button" class="botao-toggle-aside" id="toggle-aside" aria-label="Abrir ou fechar menu lateral" title="Recolher/Expandir menu">
+      &#10094;
+    </button>
+
+    <a href="index.html" class="marca">
+      <img src="../VisaoAdm.imgs/Logo1.svg" alt="Logo MusicHub" class="icone-marca">
+      <span>MusicHub</span>
+    </a>
+
+    <nav class="menu-principal">
+      <a href="index.html" class="item-menu ativo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V9.5z"/>
+        </svg>
+        <span>Explorar</span>
+      </a>
+      <a href="#busca" class="item-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="7"/>
+          <path d="M20 20l-3.5-3.5"/>
+        </svg>
+        <span>Buscar</span>
+      </a>
+      <a href="login.html" class="item-menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M4 19V5m5 14V5m5 14l4-13"/>
+        </svg>
+        <span>Sua biblioteca</span>
+      </a>
+    </nav>
+
+    <div class="secao-colecao">
+      <div class="cabecalho-colecao">
+        <span>SUA COLEÇÃO</span>
+        <a href="login.html" class="botao-adicionar" aria-label="Criar playlist">+</a>
+      </div>
+
+      <a href="login.html" class="item-curtidas">
+        <div class="icone-curtidas">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 20.5s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10.5c0 5.5-7 10-7 10z"/>
+          </svg>
+        </div>
+        <div class="info-curtidas">
+          <strong>Músicas curtidas</strong>
+          <span>Entre para ver</span>
+        </div>
+      </a>
+
+      <ul class="lista-playlists-lateral">
+        <li><a href="login.html">Criar primeira playlist</a></li>
+        <li><a href="sobre.html">Conhecer o MusicHub</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- Barra de Navegação Superior -->
+  <header class="barra-navegacao">
+    <div class="conteiner conteudo-navegacao">
+      <nav class="links-navegacao">
+        <a href="index.html" class="ativo">Explorar</a>
+        <a href="sobre.html">Sobre nós</a>
+      </nav>
+
+      <div class="acoes-navegacao">
+        <a href="login.html" class="botao-entrar">Entrar</a>
+        <a href="cadastro.html" class="botao-principal">Cadastrar-se</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="conteudo-principal">
+    <!-- Seção Hero / Destaque -->
+    <section class="secao-destaque">
+      <div class="conteiner grade-destaque">
+        <div class="texto-destaque">
+          <span class="selo-roxo">100% GRATUITO &bull; SEM ANÚNCIOS</span>
+          <h1>A vida acontece<br>no play.</h1>
+          <p class="subtitulo-destaque">
+            Ouça milhões de músicas, descubra novos artistas e crie suas próprias playlists — sem limites e sem pagar nada.
+          </p>
+
+          <div class="botoes-destaque">
+            <a href="cadastro.html" class="botao-principal">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+              <span>Começar a ouvir</span>
+            </a>
+            <a href="sobre.html" class="botao-secundario">Saiba mais</a>
+          </div>
+        </div>
+
+        <div class="imagem-destaque">
+          <img src="../VisaoAdm.imgs/cantor5.png" 
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Em Alta Agora -->
+    <section class="secao-conteudo" id="busca">
+      <div class="conteiner">
+        <div class="cabecalho-secao">
+          <div>
+            <h2>Em alta agora</h2>
+            <p>As faixas e coleções mais ouvidas da semana.</p>
+          </div>
+          <a href="login.html" class="link-roxo">Ver tudo &rarr;</a>
+        </div>
+
+        <div class="grade-cards">
+          <article class="cartao-musica">
+            <div class="capa-card">
+              <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=500&q=80" alt="Depois da meia-noite">
+            </div>
+            <h3>Depois da meia-noite</h3>
+            <p>Playlist &bull; MusicHub</p>
+          </article>
+
+          <article class="cartao-musica">
+            <div class="capa-card">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=500&q=80" alt="Sol de domingo">
+            </div>
+            <h3>Sol de domingo</h3>
+            <p>Playlist &bull; MusicHub</p>
+          </article>
+
+          <article class="cartao-musica">
+            <div class="capa-card">
+              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=500&q=80" alt="Frequência urbana">
+            </div>
+            <h3>Frequência urbana</h3>
+            <p>Playlist &bull; MusicHub</p>
+          </article>
+
+          <article class="cartao-musica">
+            <div class="capa-card">
+              <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=500&q=80" alt="Modo foco">
+            </div>
+            <h3>Modo foco</h3>
+            <p>Playlist &bull; MusicHub</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Artistas em Destaque -->
+    <section class="secao-conteudo">
+      <div class="conteiner">
+        <div class="cabecalho-secao">
+          <div>
+            <h2>Artistas em destaque</h2>
+            <p>Vozes que estão movimentando o MusicHub.</p>
+          </div>
+        </div>
+
+        <div class="grade-artistas">
+          <div class="cartao-artista">
+            <img src="../VisaoAdm.imgs/cantor1.png"  class="foto-artista">
+            <div>
+              <h3>Zé Neto &amp; Cristiano</h3>
+              <p>Sertanejo</p>
+            </div>
+          </div>
+
+          <div class="cartao-artista">
+            <img src="../VisaoAdm.imgs/cantor2.png" class="foto-artista">
+            <div>
+              <h3>Beyoncé</h3>
+              <p>Pop &amp; R&amp;B</p>
+            </div>
+          </div>
+
+          <div class="cartao-artista">
+            <img src="../VisaoAdm.imgs/cantor3.png"  class="foto-artista">
+            <div>
+              <h3>Anitta</h3>
+              <p>Pop &amp; Funk</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <div class="conteiner conteudo-rodape">
+      <div class="marca-rodape">
+        <a href="index.html" class="marca">
+          <img src="../VisaoAdm.imgs/Logo1.svg" class="icone-marca">
+          <span>MusicHub</span>
+        </a>
+        <p class="slogan">A vida acontece no play.</p>
+      </div>
+
+      <div class="direita-rodape">
+        <nav class="links-rodape">
+          <a href="sobre.html">Sobre nós</a>
+          <a href="#privacidade">Privacidade</a>
+          <a href="#termos">Termos</a>
+          <a href="#ajuda">Ajuda</a>
+        </nav>
+        <p class="direitos-autorais">&copy; 2026 MusicHub. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="sidebar.js"></script>
+</body>
+</html>

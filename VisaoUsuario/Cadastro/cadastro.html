@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MusicHub — Criar Conta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Cadastro.css">
+</head>
+<body>
+
+  <div class="tela-autenticacao">
+    <!-- imagem preenchendo todo o lado esquerdo -->
+    <aside class="painel-esquerdo">
+      <div class="envoltorio-imagem-painel">
+        <img 
+          src="../VisaoAdm.imgs/fotoMoca.avif" 
+          alt="Mulher ouvindo música com fones de ouvido"
+          class="imagem-painel"
+        >
+      </div>
+
+      <div class="topo-painel">
+        <a href="index.html" class="marca">
+          <img src="../VisaoAdm.imgs/Logo1.svg" alt="Logo MusicHub" class="icone-marca">
+          <span>MusicHub</span>
+        </a>
+
+        <div class="chamada-painel">
+          <h1>A vida acontece<br>no play.</h1>
+          <p>Sua próxima música favorita<br>está esperando por você.</p>
+        </div>
+      </div>
+
+      <div class="rodape-painel">
+        <span>UM UNIVERSO DE MÚSICA. TODO SEU.</span>
+      </div>
+    </aside>
+
+    <!-- Painel Direito (Formulário de Cadastro) -->
+    <main class="painel-direito">
+      <div class="caixa-formulario">
+        <span class="selo-boas-vindas">SEU PRIMEIRO PLAY</span>
+        <h2>Crie sua conta.</h2>
+        <p class="subtitulo-formulario">É grátis. É fácil. É o seu MusicHub.</p>
+
+        <form action="#" method="post" class="formulario-cadastro">
+          <div class="grupo-campo">
+            <label for="nome">Nome completo</label>
+            <input 
+              type="text" 
+              id="nome" 
+              name="nome" 
+              placeholder="Como podemos chamar você?" 
+              required
+            >
+          </div>
+
+          <div class="grupo-campo">
+            <label for="email">E-mail</label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              placeholder="voce@exemplo.com" 
+              required
+            >
+          </div>
+
+          <div class="grupo-campo">
+            <label for="senha">Senha</label>
+            <div class="campo-senha">
+              <input 
+                type="password" 
+                id="senha" 
+                name="senha" 
+                placeholder="Crie uma senha" 
+                required
+              >
+              <button type="button" class="botao-mostrar-senha" aria-label="Mostrar ou ocultar senha">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+            <span class="dica-campo">Use 8 ou mais caracteres, letras e números.</span>
+          </div>
+
+          <div class="grupo-campo">
+            <label for="confirmar-senha">Confirme sua senha</label>
+            <div class="campo-senha">
+              <input 
+                type="password" 
+                id="confirmar-senha" 
+                name="confirmar-senha" 
+                placeholder="Digite a senha novamente" 
+                required
+              >
+              <button type="button" class="botao-mostrar-senha" aria-label="Mostrar ou ocultar confirmação de senha">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="opcoes-cadastro">
+            <label class="caixa-selecao">
+              <input type="checkbox" name="termos" required>
+              <span class="marcador-checkbox"></span>
+              <span>Li e aceito os <a href="#" class="link-termo">Termos de Uso</a> e a <a href="#" class="link-termo">Política de Privacidade</a>.</span>
+            </label>
+          </div>
+
+          <button type="submit" class="botao-criar-conta">Criar minha conta</button>
+        </form>
+
+        <div class="divisor-login">
+          <span>Já faz parte do MusicHub?</span>
+          <a href="login.html" class="link-roxo">Entrar</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>

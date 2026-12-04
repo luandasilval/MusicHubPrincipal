@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MusicHub — Perfil do Usuário</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="perfil.css">
+</head>
+<body>
+
+  <!-- Barra de Navegação Superior -->
+  <header class="barra-navegacao">
+    <div class="conteiner conteudo-navegacao">
+      <div class="esquerda-navegacao">
+        <a href="inicio.html" class="titulo-secao-nav">Sua música</a>
+
+        <nav class="links-navegacao">
+          <a href="inicio.html">Início</a>
+          <a href="index.html">Explorar</a>
+          <a href="#playlists">Playlists</a>
+          <a href="#favoritas">Favoritas</a>
+        </nav>
+      </div>
+
+      <div class="direita-navegacao">
+        <span class="selo-gratuito">100% gratuita</span>
+
+        <a href="perfil.html" class="perfil-topo">
+          <img src="../VisaoAdm.imgs/fotoMoco.png" class="avatar-topo">
+          <div class="info-topo">
+            <strong>Rafael Costa</strong>
+            <span>Meu perfil</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="conteudo-principal">
+    <div class="conteiner">
+      <!-- Caminho de Navegação (Breadcrumb) -->
+      <nav class="caminho-navegacao" aria-label="Localização">
+        <a href="inicio.html">Sua biblioteca</a>
+        <span>/</span>
+        <span class="atual">Perfil</span>
+      </nav>
+
+      <!-- Cartão Principal do Perfil -->
+      <section class="cartao-perfil">
+        <div class="dados-perfil">
+          <img src="../VisaoAdm.imgs/fotoMoco.png" class="foto-perfil">
+
+          <div class="texto-perfil">
+            <span class="etiqueta-perfil">PERFIL DO USUÁRIO</span>
+            <h1>Rafael Costa</h1>
+            <p class="email-perfil">rafael.costa@email.com</p>
+            <p class="bio-perfil">Sua música, suas coleções, do seu jeito.</p>
+          </div>
+        </div>
+
+        <button type="button" class="botao-editar-perfil">Editar perfil</button>
+      </section>
+
+      <!-- Grade de Estatísticas -->
+      <section class="grade-estatisticas">
+        <div class="cartao-estatistica">
+          <strong>6</strong>
+          <h3>Playlists criadas</h3>
+          <p>Suas coleções pessoais</p>
+        </div>
+
+        <div class="cartao-estatistica">
+          <strong>7</strong>
+          <h3>Músicas favoritadas</h3>
+          <p>As faixas que você mais gosta</p>
+        </div>
+
+        <div class="cartao-estatistica">
+          <strong>100%</strong>
+          <h3>Gratuito</h3>
+          <p>Música para todos, sem limites</p>
+        </div>
+      </section>
+
+      <!-- Seção Suas Playlists -->
+      <section id="playlists" class="secao-playlists">
+        <div class="cabecalho-playlists">
+          <div>
+            <h2>Suas playlists</h2>
+            <p>Feitas por você, para cada momento.</p>
+          </div>
+          <a href="#" class="link-todas-playlists">Ver todas as playlists <span>&rarr;</span></a>
+        </div>
+
+        <div class="grade-playlists">
+          <!-- Playlist 1 -->
+          <article class="cartao-playlist">
+            <div class="capa-playlist">
+              <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="Depois da meia-noite">
+            </div>
+            <h4>Depois da meia-noite</h4>
+            <p>7 faixas &bull; Criada por você</p>
+          </article>
+
+          <!-- Playlist 2 -->
+          <article class="cartao-playlist">
+            <div class="capa-playlist">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80" alt="Sol de domingo">
+            </div>
+            <h4>Sol de domingo</h4>
+            <p>24 faixas &bull; Criada por você</p>
+          </article>
+
+          <!-- Playlist 3 -->
+          <article class="cartao-playlist">
+            <div class="capa-playlist">
+              <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=80" alt="Frequência urbana">
+            </div>
+            <h4>Frequência urbana</h4>
+            <p>18 faixas &bull; Criada por você</p>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Barra Inferior do Reprodutor (Player) -->
+  <footer class="barra-reprodutor">
+    <div class="musica-atual">
+      <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=120&q=80" alt="Entre órbitas">
+      <div class="detalhes-musica">
+        <strong>Entre órbitas</strong>
+        <span>Luna Martins</span>
+      </div>
+      <button type="button" class="botao-curtir-ativo" aria-label="Música favoritada">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 20.5s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10.5c0 5.5-7 10-7 10z"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="controles-centrais">
+      <div class="botoes-reproducao">
+        <button type="button" class="botao-icone-player" aria-label="Anterior">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M19 20L9 12l10-8v16zM5 19V5"/>
+          </svg>
+        </button>
+        <button type="button" class="botao-play" aria-label="Reproduzir">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M8 5v14l11-7z"/>
+          </svg>
+        </button>
+        <button type="button" class="botao-icone-player" aria-label="Próxima">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M5 4l10 8-10 8V4zM19 5v14"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="linha-progresso">
+        <span>0:00</span>
+        <div class="trilha-progresso">
+          <div class="progresso-ativo"></div>
+        </div>
+        <span>3:45</span>
+      </div>
+    </div>
+
+    <div class="controles-volume">
+      <button type="button" class="botao-icone-player" aria-label="Volume">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+        </svg>
+      </button>
+      <div class="trilha-volume">
+        <div class="volume-ativo"></div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
